@@ -1,0 +1,469 @@
+{
+  "dataset_root": "C:\\Users\\bishn\\OneDrive\\Attachments\\Desktop\\LiDAR_Project\\PlantVillage\\PlantVillage",
+  "num_classes": 15,
+  "image_size": 48,
+  "epochs": 8,
+  "batch_size": 512,
+  "splits": {
+    "train": 14446,
+    "val": 3096,
+    "test": 3096
+  },
+  "class_counts_used": {
+    "Pepper__bell___Bacterial_spot": 997,
+    "Pepper__bell___healthy": 1478,
+    "Potato___Early_blight": 1000,
+    "Potato___healthy": 152,
+    "Potato___Late_blight": 1000,
+    "Tomato__Target_Spot": 1404,
+    "Tomato__Tomato_mosaic_virus": 373,
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": 3208,
+    "Tomato_Bacterial_spot": 2127,
+    "Tomato_Early_blight": 1000,
+    "Tomato_healthy": 1591,
+    "Tomato_Late_blight": 1909,
+    "Tomato_Leaf_Mold": 952,
+    "Tomato_Septoria_leaf_spot": 1771,
+    "Tomato_Spider_mites_Two_spotted_spider_mite": 1676
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_accuracy": 0.41409090909090907,
+      "val_accuracy": 0.38856589147286824,
+      "val_macro_f1": 0.25473885914886174,
+      "val_weighted_f1": 0.32771477564510226
+    },
+    {
+      "epoch": 2,
+      "train_accuracy": 0.45590909090909093,
+      "val_accuracy": 0.46027131782945735,
+      "val_macro_f1": 0.3203897223924964,
+      "val_weighted_f1": 0.39090763128547773
+    },
+    {
+      "epoch": 3,
+      "train_accuracy": 0.5177272727272727,
+      "val_accuracy": 0.480297157622739,
+      "val_macro_f1": 0.3491533482122929,
+      "val_weighted_f1": 0.4553334972047008
+    },
+    {
+      "epoch": 4,
+      "train_accuracy": 0.3881818181818182,
+      "val_accuracy": 0.35755813953488375,
+      "val_macro_f1": 0.23804433031026884,
+      "val_weighted_f1": 0.30978763851334085
+    },
+    {
+      "epoch": 5,
+      "train_accuracy": 0.53,
+      "val_accuracy": 0.46511627906976744,
+      "val_macro_f1": 0.3459633058601815,
+      "val_weighted_f1": 0.43255774525274804
+    },
+    {
+      "epoch": 6,
+      "train_accuracy": 0.6168181818181818,
+      "val_accuracy": 0.5671834625322998,
+      "val_macro_f1": 0.47283052886371946,
+      "val_weighted_f1": 0.5580583669975158
+    },
+    {
+      "epoch": 7,
+      "train_accuracy": 0.5186363636363637,
+      "val_accuracy": 0.47189922480620156,
+      "val_macro_f1": 0.3945790929714749,
+      "val_weighted_f1": 0.4222785005248513
+    },
+    {
+      "epoch": 8,
+      "train_accuracy": 0.5268181818181819,
+      "val_accuracy": 0.4738372093023256,
+      "val_macro_f1": 0.4099079205446002,
+      "val_weighted_f1": 0.5026584682607332
+    }
+  ],
+  "test_accuracy": 0.47189922480620156,
+  "test_macro_f1": 0.42113056840753493,
+  "test_weighted_f1": 0.5041394596788887,
+  "classification_report": {
+    "Pepper__bell___Bacterial_spot": {
+      "precision": 0.10963748894783377,
+      "recall": 0.8322147651006712,
+      "f1-score": 0.19375,
+      "support": 149.0
+    },
+    "Pepper__bell___healthy": {
+      "precision": 0.8061224489795918,
+      "recall": 0.7117117117117117,
+      "f1-score": 0.7559808612440191,
+      "support": 222.0
+    },
+    "Potato___Early_blight": {
+      "precision": 0.9787234042553191,
+      "recall": 0.30666666666666664,
+      "f1-score": 0.467005076142132,
+      "support": 150.0
+    },
+    "Potato___Late_blight": {
+      "precision": 0.3172043010752688,
+      "recall": 0.3933333333333333,
+      "f1-score": 0.35119047619047616,
+      "support": 150.0
+    },
+    "Potato___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 23.0
+    },
+    "Tomato_Bacterial_spot": {
+      "precision": 0.5545722713864307,
+      "recall": 0.5893416927899686,
+      "f1-score": 0.5714285714285714,
+      "support": 319.0
+    },
+    "Tomato_Early_blight": {
+      "precision": 0.8,
+      "recall": 0.05333333333333334,
+      "f1-score": 0.1,
+      "support": 150.0
+    },
+    "Tomato_Late_blight": {
+      "precision": 0.6015325670498084,
+      "recall": 0.548951048951049,
+      "f1-score": 0.5740402193784278,
+      "support": 286.0
+    },
+    "Tomato_Leaf_Mold": {
+      "precision": 0.7185185185185186,
+      "recall": 0.6783216783216783,
+      "f1-score": 0.697841726618705,
+      "support": 143.0
+    },
+    "Tomato_Septoria_leaf_spot": {
+      "precision": 0.5311203319502075,
+      "recall": 0.48120300751879697,
+      "f1-score": 0.504930966469428,
+      "support": 266.0
+    },
+    "Tomato_Spider_mites_Two_spotted_spider_mite": {
+      "precision": 0.7865853658536586,
+      "recall": 0.5139442231075697,
+      "f1-score": 0.6216867469879518,
+      "support": 251.0
+    },
+    "Tomato__Target_Spot": {
+      "precision": 0.8125,
+      "recall": 0.061611374407582936,
+      "f1-score": 0.1145374449339207,
+      "support": 211.0
+    },
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+      "precision": 0.9618055555555556,
+      "recall": 0.5758835758835759,
+      "f1-score": 0.7204161248374512,
+      "support": 481.0
+    },
+    "Tomato__Tomato_mosaic_virus": {
+      "precision": 0.8571428571428571,
+      "recall": 0.10714285714285714,
+      "f1-score": 0.19047619047619047,
+      "support": 56.0
+    },
+    "Tomato_healthy": {
+      "precision": 0.9594594594594594,
+      "recall": 0.29707112970711297,
+      "f1-score": 0.4536741214057508,
+      "support": 239.0
+    },
+    "accuracy": 0.47189922480620156,
+    "macro avg": {
+      "precision": 0.6529949713449673,
+      "recall": 0.4100486931983938,
+      "f1-score": 0.42113056840753493,
+      "support": 3096.0
+    },
+    "weighted avg": {
+      "precision": 0.714298146118865,
+      "recall": 0.47189922480620156,
+      "f1-score": 0.5041394596788887,
+      "support": 3096.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      124,
+      8,
+      0,
+      7,
+      0,
+      3,
+      0,
+      1,
+      0,
+      5,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      52,
+      158,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      75,
+      2,
+      46,
+      17,
+      0,
+      1,
+      0,
+      6,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      77,
+      3,
+      0,
+      59,
+      0,
+      2,
+      0,
+      3,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      21,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      104,
+      1,
+      0,
+      2,
+      0,
+      188,
+      0,
+      16,
+      0,
+      1,
+      0,
+      0,
+      6,
+      0,
+      1
+    ],
+    [
+      65,
+      1,
+      0,
+      1,
+      0,
+      43,
+      8,
+      19,
+      5,
+      3,
+      3,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      69,
+      4,
+      1,
+      17,
+      0,
+      23,
+      1,
+      157,
+      8,
+      4,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      21,
+      0,
+      0,
+      3,
+      0,
+      2,
+      0,
+      3,
+      97,
+      14,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      97,
+      5,
+      0,
+      8,
+      0,
+      7,
+      0,
+      9,
+      9,
+      128,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      84,
+      0,
+      0,
+      5,
+      0,
+      6,
+      0,
+      7,
+      4,
+      14,
+      129,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      130,
+      5,
+      0,
+      16,
+      1,
+      5,
+      1,
+      2,
+      2,
+      19,
+      15,
+      13,
+      0,
+      0,
+      2
+    ],
+    [
+      138,
+      4,
+      0,
+      6,
+      0,
+      38,
+      0,
+      7,
+      1,
+      3,
+      7,
+      0,
+      277,
+      0,
+      0
+    ],
+    [
+      10,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      8,
+      26,
+      3,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      64,
+      4,
+      0,
+      38,
+      0,
+      21,
+      0,
+      31,
+      1,
+      7,
+      1,
+      1,
+      0,
+      0,
+      71
+    ]
+  ],
+  "class_to_idx": {
+    "Pepper__bell___Bacterial_spot": 0,
+    "Pepper__bell___healthy": 1,
+    "Potato___Early_blight": 2,
+    "Potato___Late_blight": 3,
+    "Potato___healthy": 4,
+    "Tomato_Bacterial_spot": 5,
+    "Tomato_Early_blight": 6,
+    "Tomato_Late_blight": 7,
+    "Tomato_Leaf_Mold": 8,
+    "Tomato_Septoria_leaf_spot": 9,
+    "Tomato_Spider_mites_Two_spotted_spider_mite": 10,
+    "Tomato__Target_Spot": 11,
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": 12,
+    "Tomato__Tomato_mosaic_virus": 13,
+    "Tomato_healthy": 14
+  }
+}

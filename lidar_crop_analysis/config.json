@@ -1,0 +1,21 @@
+{
+    "voxel_size": 0.01,
+    "outlier_removal": true,
+    "compute_normals": true,
+    "grid_size": 0.1,
+    "height_bins": 50,
+    "n_layers": 10,
+    "segmentation_method": "dbscan",
+    "eps": 0.1,
+    "min_samples": 10,
+    "n_clusters": 5,
+    "intensity_weight": 0.15,
+    "density_weight": 0.20,
+    "point_size": 1,
+    "visualize_height_map": true,
+    "visualize_segments": true,
+    "output_dir": "./results",
+    "save_point_clouds": false,
+    "use_gpu": false,
+    "random_seed": 42
+}
